@@ -10,7 +10,7 @@ public class SignupPage extends JFrame {
 
     public SignupPage() {
         setTitle("RapidIQ - Sign Up");
-        setSize(1090,680);
+        setSize(1091,681);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null); setResizable(false);
         JPanel main = new JPanel(new GridLayout(1,2));

@@ -80,7 +80,7 @@ public class QuizWindow extends JFrame {
         // ── Top bar ──────────────────────────────────────────────────────────
         JPanel topBar = new JPanel(new BorderLayout(12,0));
         topBar.setBackground(Color.WHITE);
-        topBar.setBorder(new EmptyBorder(14,24,14,24));
+        topBar.setBorder(new EmptyBorder(15,25,12,25));
 
         qNumLbl = new JLabel("Question 1 / " + questions.size());
         qNumLbl.setFont(AppConstants.F_H2); qNumLbl.setForeground(AppConstants.TEXT_GRAY);
